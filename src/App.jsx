@@ -7,20 +7,20 @@ function App() {
   const [items, setItems] = useState([]);
   const [itemToEdit, setItemToEdit] = useState(null);
 
+  // Cargar datos de LocalStorage al iniciar
   useEffect(() => {
-    const storedItems = 
-  JSON.parse(localStorage.getItem('items')) || [];
+    const storedItems = JSON.parse(localStorage.getItem('items')) || [];
     setItems(storedItems);
   }, []);
 
+  // Guardar en LocalStorage cada vez que cambien los items
   useEffect(() => {
     localStorage.setItem('items', JSON.stringify(items));
   }, [items]);
 
   const addOrUpdateItem = (value) => {
     if (itemToEdit) {
-      setItems(items.map(item => item.id === 
-    itemToEdit.id ? { ...item, value } : item));
+      setItems(items.map(item => item.id === itemToEdit.id ? { ...item, value } : item));
       setItemToEdit(null);
     } else {
       setItems([...items, { id: Date.now(), value }]);
@@ -42,7 +42,11 @@ function App() {
         addOrUpdateItem={addOrUpdateItem}
         itemToEdit={itemToEdit}
       />
-      <List items={items} deleteItem={deleteItem} editItem={editItem} />
+      <List 
+        items={items} 
+        deleteItem={deleteItem} 
+        editItem={editItem} 
+      />
     </div>
   );
 }
