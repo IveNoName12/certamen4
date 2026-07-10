@@ -1,0 +1,99 @@
+/* Contenedor principal estilo Tarjeta */
+.App {
+  max-width: 550px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.274);
+  font-family: "Times New Roman", Times, serif;
+}
+
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 24px;
+}
+
+/* Formulario */
+.form-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.form-input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #bdc3c7;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+/* Foco del input */
+.form-input:focus {
+  border-color: #3498db;
+}
+
+.btn-submit {
+  padding: 12px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Lista y Elementos */
+.item-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 10px;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.item-text {
+  font-size: 16px;
+  color: #34495e;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+}
+
+/* Botones con colores diferenciados de la rúbrica */
+.btn-edit {
+  background-color: #2ecc71; /* Verde */
+  color: rgb(233, 230, 230);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-delete {
+  background-color: #e74c3c; /* Rojo */
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.9;
+}
