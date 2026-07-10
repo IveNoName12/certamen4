@@ -1,99 +1,173 @@
-/* Contenedor principal estilo Tarjeta */
+/* STREAMING_CHUNK: Definiendo estilos base del contenedor principal */
 .App {
-  max-width: 550px;
-  margin: 40px auto;
-  padding: 30px;
-  background-color: #ffffff;
-  border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.274);
-  font-family: "Times New Roman", Times, serif;
+max-width: 550px;
+margin: 40px auto;
+padding: 30px;
+background-color: #ffffff;
+border-radius: 12px;
+box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+font-family: Arial, sans-serif;
 }
 
-h2 {
-  text-align: center;
-  color: #2c3e50;
-  margin-bottom: 24px;
+h1 {
+text-align: center;
+color: #2c3e50;
+margin-bottom: 24px;
+}
+
+/* STREAMING_CHUNK: Estilizando el buscador en tiempo real */
+.search-input {
+width: 100%;
+padding: 12px 14px;
+margin-bottom: 20px;
+border: 2px solid #bdc3c7;
+border-radius: 6px;
+font-size: 15px;
+outline: none;
+box-sizing: border-box;
+transition: border-color 0.2s;
+}
+
+.search-input:focus {
+border-color: #3498db;
+}
+
+/* Contador de elementos */
+.item-counter {
+font-size: 14px;
+color: #7f8c8d;
+font-weight: bold;
+margin-bottom: 15px;
+text-align: right;
+background-color: #f8f9fa;
+padding: 6px 12px;
+border-radius: 6px;
+display: inline-block;
 }
 
 /* Formulario */
 .form-container {
-  display: flex;
-  gap: 10px;
-  margin-bottom: 5px;
+display: flex;
+gap: 10px;
+margin-bottom: 25px;
 }
 
 .form-input {
-  flex: 1;
-  padding: 12px;
-  border: 2px solid #bdc3c7;
-  border-radius: 6px;
-  font-size: 16px;
-  outline: none;
-  transition: border-color 0.2s;
+flex: 1;
+padding: 12px;
+border: 2px solid #bdc3c7;
+border-radius: 6px;
+font-size: 16px;
+outline: none;
+transition: border-color 0.2s;
 }
 
-/* Foco del input */
 .form-input:focus {
-  border-color: #3498db;
+border-color: #3498db;
 }
 
 .btn-submit {
-  padding: 12px 20px;
-  background-color: #3498db;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  font-weight: bold;
-  cursor: pointer;
-  font-size: 14px;
+padding: 12px 20px;
+background-color: #3498db;
+color: white;
+border: none;
+border-radius: 6px;
+font-weight: bold;
+cursor: pointer;
+font-size: 14px;
 }
 
-/* Lista y Elementos */
+/* STREAMING_CHUNK: Estilizando la lista y controles de completado */
 .item-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+list-style: none;
+padding: 0;
+margin: 0;
 }
 
 .item-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 14px 10px;
-  border-bottom: 1px solid #ecf0f1;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 14px 10px;
+border-bottom: 1px solid #ecf0f1;
+}
+
+.item-content {
+display: flex;
+align-items: center;
+gap: 12px;
+}
+
+.item-checkbox {
+width: 18px;
+height: 18px;
+cursor: pointer;
 }
 
 .item-text {
-  font-size: 16px;
-  color: #34495e;
+font-size: 16px;
+color: #34495e;
+transition: all 0.2s;
+}
+
+/* Requisito: Estilo tachado para completados */
+.item-text.completed {
+text-decoration: line-through;
+color: #bdc3c7;
+font-style: italic;
 }
 
 .button-group {
-  display: flex;
-  gap: 8px;
+display: flex;
+gap: 8px;
 }
 
-/* Botones con colores diferenciados de la rúbrica */
 .btn-edit {
-  background-color: #2ecc71; /* Verde */
-  color: rgb(233, 230, 230);
-  border: none;
-  padding: 8px 14px;
-  border-radius: 4px;
-  cursor: pointer;
-  font-weight: bold;
+background-color: #2ecc71;
+color: white;
+border: none;
+padding: 8px 14px;
+border-radius: 4px;
+cursor: pointer;
+font-weight: bold;
+}
+
+/* Deshabilitar botón de edición si ya está completado */
+.btn-edit:disabled {
+background-color: #bdc3c7;
+cursor: not-allowed;
+opacity: 0.6;
 }
 
 .btn-delete {
-  background-color: #e74c3c; /* Rojo */
-  color: white;
-  border: none;
-  padding: 8px 14px;
-  border-radius: 4px;
-  cursor: pointer;
-  font-weight: bold;
+background-color: #e74c3c; /* Rojo */
+color: white;
+border: none;
+padding: 8px 14px;
+border-radius: 4px;
+cursor: pointer;
+font-weight: bold;
+}
+
+/* STREAMING_CHUNK: Estilizando el botón para vaciar todo */
+.btn-clear-all {
+width: 100%;
+padding: 12px;
+background-color: #95a5a6;
+color: white;
+border: none;
+border-radius: 6px;
+font-weight: bold;
+font-size: 14px;
+cursor: pointer;
+margin-top: 20px;
+transition: background-color 0.2s;
+}
+
+.btn-clear-all:hover {
+background-color: #c0392b; /* Al hacer hover cambia a rojo destructivo */
 }
 
 button:hover {
-  opacity: 0.9;
+opacity: 0.9;
 }
